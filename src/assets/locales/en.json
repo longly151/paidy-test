@@ -1,0 +1,26 @@
+{
+  "common": {
+    "goToSettings": "Go to Settings",
+    "cancel": "Cancel",
+    "add": "Add",
+    "update": "Update",
+    "remove": "Remove"
+  },
+  "auth": {
+    "setAuthenticationToProceed": "Set Authentication to Proceed",
+    "authenticateToAccessTheApp": "Authenticate to access the app",
+    "authenticateInstructionIOS": "To use authentication:\n\n1. Go to Settings → Face ID & Passcode (or Touch ID & Passcode)\n2. Enable Face ID or Touch ID for this app\n3. Set up a device passcode if you haven't already\n\nWould you like to open Settings now?",
+    "logout": "Logout",
+    "authenticate": "Authenticate",
+    "authenticating": "Authenticating...",
+    "usePasscode": "Use Passcode",
+    "cancelledAuthentication": "Authentication was cancelled",
+    "failedAuthentication": "Authentication failed",
+    "errorAuthentication": "An error occurred during authentication"
+  },
+  "main": {
+    "todo": "TODO",
+    "enterHere": "Enter here",
+    "noTodo": "No todos yet. Add one below!"
+  }
+}

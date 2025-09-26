@@ -1,4 +1,4 @@
-import AppContainer from './src/app/app.container';
+import AppContainer from './src';
 import './global.css';
 
 function App() {

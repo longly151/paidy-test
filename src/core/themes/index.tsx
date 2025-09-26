@@ -1,6 +1,6 @@
 import React from 'react';
 import { StyleProp, View, ViewStyle } from 'react-native';
-import { vars, useColorScheme } from 'nativewind';
+import { vars } from 'nativewind';
 import DefaultTheme from './config/default/index';
 
 export const themes = {
@@ -10,18 +10,28 @@ export const themes = {
 const tailwindThemes = {
   Default: {
     light: vars(
-      Object.keys(DefaultTheme.Light.colors).reduce((result: any, currentKey) => {
-        result[`--color-${currentKey}`] =
-          DefaultTheme.Light.colors[currentKey as keyof typeof DefaultTheme.Light.colors];
-        return result;
-      }, {}),
+      Object.keys(DefaultTheme.Light.colors).reduce(
+        (result: any, currentKey) => {
+          result[`--color-${currentKey}`] =
+            DefaultTheme.Light.colors[
+              currentKey as keyof typeof DefaultTheme.Light.colors
+            ];
+          return result;
+        },
+        {},
+      ),
     ),
     dark: vars(
-      Object.keys(DefaultTheme.Dark.colors).reduce((result: any, currentKey) => {
-        result[`--color-${currentKey}`] =
-          DefaultTheme.Dark.colors[currentKey as keyof typeof DefaultTheme.Dark.colors];
-        return result;
-      }, {}),
+      Object.keys(DefaultTheme.Dark.colors).reduce(
+        (result: any, currentKey) => {
+          result[`--color-${currentKey}`] =
+            DefaultTheme.Dark.colors[
+              currentKey as keyof typeof DefaultTheme.Dark.colors
+            ];
+          return result;
+        },
+        {},
+      ),
     ),
   },
 };
@@ -34,7 +44,10 @@ export interface ThemeProps {
 
 const Theme: React.FC<ThemeProps> = props => {
   const { name = 'Default', style, children, ...otherProps } = props;
-  const { colorScheme } = useColorScheme();
+
+  // Only use light theme based on the requirement of the test
+  // => Can change to "const colorScheme = useColorScheme()" from nativewind to apply dark theme if needed
+  const colorScheme = 'light';
 
   return (
     <View

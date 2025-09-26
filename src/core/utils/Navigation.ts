@@ -1,4 +1,4 @@
-import { ScreenName } from '@/containers/routes/Type';
+import { ScreenName } from '@/app/routes/type';
 import * as React from 'react';
 import {
   StackActions,

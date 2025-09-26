@@ -7,7 +7,7 @@ import { render } from '@testing-library/react-native';
 import App from '../App';
 
 // Mock AppContainer
-jest.mock('../src/app/app.container', () => {
+jest.mock('../src/index', () => {
   return () => null;
 });
 

@@ -3,7 +3,7 @@
  */
 
 import { MMKV } from 'react-native-mmkv';
-import mmkvStorage from '../../../src/core/configs/storage';
+import mmkvStorage from '../../../src/core/services/storage';
 
 // Get the mocked MMKV instance from the global setup
 const MockedMMKV = MMKV as jest.MockedClass<typeof MMKV>;
